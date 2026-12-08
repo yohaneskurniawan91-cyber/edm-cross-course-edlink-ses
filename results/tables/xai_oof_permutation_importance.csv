@@ -1,0 +1,15 @@
+Feature,OOF_R2_Drop_Mean,OOF_R2_Drop_SD,Relative_Contribution_Pct
+uts_z,0.4021,0.0542,64.15
+tugas_z,0.0414,0.0183,6.6
+access_interval_std_days,0.0405,0.0143,6.46
+student_engagement_score,0.0393,0.0189,6.27
+quiz_z,0.0363,0.0195,5.79
+course_Komunikasi Pendidikan,0.0284,0.0115,4.53
+avg_hours_before_deadline,0.0178,0.0103,2.84
+course_Konsep Dasar Fisika SD,0.0072,0.0041,1.15
+on_time_submission_ratio,0.0065,0.0036,1.04
+ses_feedback_pct,0.0033,0.0033,0.53
+ses_interaksi_pct,0.0019,0.0022,0.31
+ses_presensi_pct,0.0008,0.0007,0.12
+lms_total_clicks,0.0007,0.001,0.12
+lms_login_freq,0.0006,0.0006,0.1

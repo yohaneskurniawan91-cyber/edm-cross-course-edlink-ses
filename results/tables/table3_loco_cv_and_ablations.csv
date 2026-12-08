@@ -1,0 +1,31 @@
+Target_Course,Scenario,Accuracy,F1,AUC_ROC,PR_AUC,RMSE,R2
+Penelitian Pendidikan,Baseline_1_Majority_Mean,78.14,0.0,0.5,0.2186,13.81,-0.0906
+Penelitian Pendidikan,Baseline_2_MidExam_Only_Linear,82.33,0.7031,0.9653,0.885,7.85,0.648
+Penelitian Pendidikan,Baseline_3a_Behavioral_Only_Linear,81.86,0.6549,0.8842,0.7012,7.92,0.6417
+Penelitian Pendidikan,Baseline_3b_Behavioral_Only_GB,73.95,0.5692,0.8545,0.6085,8.49,0.588
+Penelitian Pendidikan,Ablation_1_Clicks_Login_Only_GB,79.07,0.6087,0.8612,0.6238,9.12,0.5245
+Penelitian Pendidikan,Ablation_2_Timestamp_SES_NoGrades_GB,68.37,0.5,0.8167,0.518,8.95,0.5422
+Penelitian Pendidikan,Full_MultiSource_Logistic_Ridge,83.72,0.7287,0.9904,0.971,5.46,0.8296
+Penelitian Pendidikan,Full_MultiSource_Random_Forest,85.12,0.7419,0.9814,0.9388,6.06,0.7901
+Penelitian Pendidikan,Full_MultiSource_Gradient_Boosting,83.26,0.7231,0.9826,0.9494,5.87,0.8028
+Penelitian Pendidikan,Full_MultiSource_GB_Bayes_Recalibrated,87.91,0.7833,0.9826,0.9494,5.87,0.8028
+Konsep Dasar Fisika SD,Baseline_1_Majority_Mean,64.39,0.0,0.5,0.3561,13.03,-0.0218
+Konsep Dasar Fisika SD,Baseline_2_MidExam_Only_Linear,85.61,0.7654,0.9488,0.9183,6.84,0.718
+Konsep Dasar Fisika SD,Baseline_3a_Behavioral_Only_Linear,78.79,0.6744,0.8783,0.7829,6.98,0.7066
+Konsep Dasar Fisika SD,Baseline_3b_Behavioral_Only_GB,79.55,0.7097,0.8596,0.7676,7.3,0.6787
+Konsep Dasar Fisika SD,Ablation_1_Clicks_Login_Only_GB,75.76,0.6522,0.8299,0.747,8.14,0.6013
+Konsep Dasar Fisika SD,Ablation_2_Timestamp_SES_NoGrades_GB,81.06,0.6988,0.8516,0.7327,7.78,0.6356
+Konsep Dasar Fisika SD,Full_MultiSource_Logistic_Ridge,90.15,0.8434,0.9905,0.9828,4.13,0.8975
+Konsep Dasar Fisika SD,Full_MultiSource_Random_Forest,89.39,0.8333,0.979,0.964,4.91,0.8547
+Konsep Dasar Fisika SD,Full_MultiSource_Gradient_Boosting,88.64,0.8235,0.9727,0.9517,5.06,0.846
+Konsep Dasar Fisika SD,Full_MultiSource_GB_Bayes_Recalibrated,88.64,0.8315,0.9727,0.9517,5.06,0.846
+Komunikasi Pendidikan,Baseline_1_Majority_Mean,54.55,0.0,0.5,0.4545,12.7,-0.0912
+Komunikasi Pendidikan,Baseline_2_MidExam_Only_Linear,76.14,0.6441,0.9385,0.9389,8.39,0.5233
+Komunikasi Pendidikan,Baseline_3a_Behavioral_Only_Linear,65.91,0.4643,0.8609,0.7963,9.08,0.4427
+Komunikasi Pendidikan,Baseline_3b_Behavioral_Only_GB,69.32,0.5424,0.8271,0.7922,9.4,0.402
+Komunikasi Pendidikan,Ablation_1_Clicks_Login_Only_GB,73.86,0.6567,0.8755,0.8522,8.97,0.4553
+Komunikasi Pendidikan,Ablation_2_Timestamp_SES_NoGrades_GB,65.91,0.4828,0.8031,0.7357,9.93,0.3332
+Komunikasi Pendidikan,Full_MultiSource_Logistic_Ridge,81.82,0.75,0.9953,0.9949,6.13,0.7456
+Komunikasi Pendidikan,Full_MultiSource_Random_Forest,79.55,0.7097,0.975,0.9756,6.65,0.7006
+Komunikasi Pendidikan,Full_MultiSource_Gradient_Boosting,81.82,0.75,0.9745,0.9764,6.38,0.725
+Komunikasi Pendidikan,Full_MultiSource_GB_Bayes_Recalibrated,85.23,0.806,0.9745,0.9764,6.38,0.725

@@ -1,0 +1,11 @@
+Scenario,Accuracy,F1,AUC_ROC,PR_AUC,RMSE,R2
+Baseline_1_Majority_Mean,65.6933,0.0,0.5,0.3431,13.18,-0.0679
+Baseline_2_MidExam_Only_Linear,81.36,0.7042,0.9509,0.9141,7.6933,0.6298
+Baseline_3a_Behavioral_Only_Linear,75.52,0.5979,0.8745,0.7601,7.9933,0.597
+Baseline_3b_Behavioral_Only_GB,74.2733,0.6071,0.8471,0.7228,8.3967,0.5562
+Ablation_1_Clicks_Login_Only_GB,76.23,0.6392,0.8555,0.741,8.7433,0.527
+Ablation_2_Timestamp_SES_NoGrades_GB,71.78,0.5605,0.8238,0.6621,8.8867,0.5037
+Full_MultiSource_Logistic_Ridge,85.23,0.774,0.9921,0.9829,5.24,0.8242
+Full_MultiSource_Random_Forest,84.6867,0.7616,0.9785,0.9595,5.8733,0.7818
+Full_MultiSource_Gradient_Boosting,84.5733,0.7655,0.9766,0.9592,5.77,0.7913
+Full_MultiSource_GB_Bayes_Recalibrated,87.26,0.8069,0.9766,0.9592,5.77,0.7913

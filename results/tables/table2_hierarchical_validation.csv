@@ -1,0 +1,13 @@
+Validation_Scheme,Task,Model,Accuracy_Mean,Accuracy_SD,F1_Mean,AUC_ROC_Mean,PR_AUC_Mean,Brier_Mean,RMSE_Mean,RMSE_SD,R2_Mean_Pct
+Stratified_5Fold,Risk Classification,Regularized_Logistic_L2,96.32,2.74,0.9411,0.9926,0.9845,0.0317,,,
+Stratified_5Fold,Risk Classification,Random_Forest,90.57,2.49,0.84,0.9743,0.9498,0.0664,,,
+Stratified_5Fold,Risk Classification,Gradient_Boosting,91.95,2.7,0.8676,0.9793,0.9566,0.0522,,,
+Stratified_5Fold,Final Exam Regression,Regularized_Ridge_L2,,,,,,,4.22,0.15,89.36
+Stratified_5Fold,Final Exam Regression,Random_Forest,,,,,,,4.95,0.48,85.49
+Stratified_5Fold,Final Exam Regression,Gradient_Boosting,,,,,,,4.86,0.22,85.8
+GroupKFold_10Classes,Risk Classification,Regularized_Logistic_L2,96.79,3.11,0.9435,0.9942,0.9853,0.0286,,,
+GroupKFold_10Classes,Risk Classification,Random_Forest,89.85,4.88,0.8264,0.9812,0.9587,0.0727,,,
+GroupKFold_10Classes,Risk Classification,Gradient_Boosting,92.16,4.19,0.8698,0.9832,0.9618,0.055,,,
+GroupKFold_10Classes,Final Exam Regression,Regularized_Ridge_L2,,,,,,,4.2,0.43,88.88
+GroupKFold_10Classes,Final Exam Regression,Random_Forest,,,,,,,5.0,0.72,84.14
+GroupKFold_10Classes,Final Exam Regression,Gradient_Boosting,,,,,,,4.89,0.57,84.99
